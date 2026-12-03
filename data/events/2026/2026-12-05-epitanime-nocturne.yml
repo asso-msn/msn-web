@@ -1,0 +1,15 @@
+name: Nocturne Epitanime d'Hiver
+dates:
+  - 2026-12-05
+start_time: 2000
+end_time: 600
+nightly: true
+games:
+  - 2dx
+  - itg
+  - sdvx
+  - taiko
+
+links:
+  Site web: https://www.epitanime.com/2026/11/10/la-nocturne-dhiver-2026/
+  Billeterie: https://www.helloasso.com/associations/epitanime/evenements/nocturne-d-hiver-2026
