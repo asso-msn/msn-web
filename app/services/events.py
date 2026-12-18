@@ -73,7 +73,13 @@ class Event:
     def arrow(self):
         if not self.date:
             return None
-        return arrow.get(self.date)
+        event_date = arrow.get(self.date)
+        if self.start_time is not None:
+            event_date = event_date.replace(
+                hour=self.start_time // 100,
+                minute=self.start_time % 100,
+            )
+        return event_date
 
     @property
     def relative_time(self):
