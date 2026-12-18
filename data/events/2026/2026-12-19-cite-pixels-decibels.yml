@@ -1,0 +1,18 @@
+name: Pixels & décibels
+dates:
+  - 2026-12-19
+start_time: 1400
+end_time: 1800
+hero: https://asso-msn.fr/assets/events/cds-adobestock-bruno-bleu.jpeg
+location: Le Carrefour numérique, Cité des sciences et de l'industrie
+description: |
+  MSN animera lors de cet événement à la Cité des Sciences et de l'Industrie
+  plusieurs setups pour découvrir les jeux musicaux d'arcade.
+  Accès libre et gratuit.
+games:
+  - ddr
+  - popn
+  - sdvx
+  - taiko
+links:
+  Site web: https://www.cite-sciences.fr/fr/au-programme/lieux-ressources/carrefour-numerique2/evenements/les-samedis-du-jeu-video/pixels-decibels
